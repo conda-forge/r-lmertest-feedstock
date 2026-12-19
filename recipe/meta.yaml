@@ -3,7 +3,7 @@
 
 package:
   name: r-lmertest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a0c5e6958940824fe09fc595383548e65ff08d3e363f4940e84a51084c025968
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
